@@ -1,6 +1,6 @@
 body {
-    background-color: #ACBEA3;
-    color: #001514;
+    background-color: #A7CFEC;
+    color: #28587B;
     font-size: 16px;
     font-style:italic;
     line-height: 1.5;
@@ -18,6 +18,9 @@ p {
 }
 
 a {
-    color: #6F0426;
+    color: #2A1220;
     text-decoration: underline;
+}
+a:hover {
+    color: #a1708c;
 }
